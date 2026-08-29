@@ -38,8 +38,9 @@ V100 虽已过时，但凭借 **900 GB/s 显存带宽**、**NVLink 高速互联*
 
 | 模型 | 框架 | 卡数 | 生成速度 (tok/s) |
 |------|------|------|------------------|
+| Qwen3.6‑27B‑AWQ | 1Cat‑vLLM v1.3.0 | 2×V100 NVLink | ~110 |
 | Qwen3.5‑35B‑A3B‑Q4_K_M | llama.cpp | 2×V100 PCIe | ~107 |
-| Qwen3.5‑35B‑A3B‑AWQ | 1Cat‑vLLM | 2×V100 NVLink | ~103 |
+| Qwen3.5‑35B‑A3B‑AWQ | 1Cat‑vLLM v1.3.0 | 2×V100 NVLink | ~103 |
 | Qwen3.5‑9B‑Q4_K_M | llama.cpp | 1×V100 PCIe | ~90 |
 
 > 完整跑分数据请见 [3.1 节](V100显卡使用经验.md#3-推理框架选型与部署)。
